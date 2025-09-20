@@ -1,6 +1,8 @@
 # 📝 Rust Notes App
 
 A modern, intuitive note-taking application built with Rust and egui, featuring automatic SQLite database persistence and a clean, user-friendly interface.
+<img width="777" height="496" alt="Screenshot 2025-09-19 at 6 02 38 PM" src="https://github.com/user-attachments/assets/5572cfca-eacb-4829-894f-713e6eacae38" />
+
 
 ## ✨ Features
 
