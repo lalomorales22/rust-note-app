@@ -42,8 +42,8 @@ A modern, intuitive note-taking application built with Rust and egui, featuring 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://
-   cd note-app
+   git clone https://github.com/lalomorales22/rust-note-app.git
+   cd rust-note-app
    ```
 
 2. **Build the project:**
